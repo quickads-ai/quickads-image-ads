@@ -1,0 +1,23 @@
+{
+  "name": "quickads-image-ads",
+  "description": "QuickAds image ad skills that run on the QuickAds MCP server.",
+  "owner": {
+    "name": "QuickAds",
+    "email": "support@quickads.ai",
+    "url": "https://www.quickads.ai"
+  },
+  "plugins": [
+    {
+      "name": "quickads-image-ads",
+      "source": "./plugins/quickads-image-ads",
+      "description": "Connects the QuickAds MCP server and adds skills for image ads from a product URL, ads in the style of a reference ad, and ad variations.",
+      "category": "marketing",
+      "tags": [
+        "image ads",
+        "ai ad generator",
+        "ad creatives",
+        "mcp"
+      ]
+    }
+  ]
+}

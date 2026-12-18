@@ -1,0 +1,23 @@
+{
+  "name": "quickads-image-ads",
+  "displayName": "QuickAds Image Ads",
+  "version": "0.1.0",
+  "description": "Image ads for AI agents: make image ads from a product page URL, copy the layout of an ad you like onto your product, and make variations of your own ads. Connects the QuickAds MCP server (making ads uses image credits).",
+  "author": {
+    "name": "QuickAds",
+    "email": "support@quickads.ai",
+    "url": "https://www.quickads.ai"
+  },
+  "homepage": "https://www.quickads.ai/mcp",
+  "repository": "https://github.com/quickads-ai/quickads-image-ads",
+  "keywords": [
+    "image ads",
+    "ai ad generator",
+    "ad creatives",
+    "product url to ad",
+    "ad variations",
+    "facebook ads",
+    "instagram ads",
+    "mcp"
+  ]
+}

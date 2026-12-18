@@ -1,0 +1,20 @@
+{
+  "name": "quickads-image-ads",
+  "interface": {
+    "displayName": "QuickAds Image Ads"
+  },
+  "plugins": [
+    {
+      "name": "quickads-image-ads",
+      "source": {
+        "source": "local",
+        "path": "./plugins/quickads-image-ads"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
